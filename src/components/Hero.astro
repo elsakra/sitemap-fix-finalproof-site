@@ -1,0 +1,94 @@
+---
+export interface Props {
+  title: string;
+  subtitle?: string;
+  backgroundImage?: string;
+  showCTA?: boolean;
+  ctaText?: string;
+  ctaLink?: string;
+}
+
+const { 
+  title, 
+  subtitle, 
+  backgroundImage = 'https://res.cloudinary.com/dil14r8je/image/upload/v1768334222/auto-site-builder/sitemap-fix-finalproof/image_1.jpg',
+  showCTA = true,
+  ctaText = 'Call us today at (662) 349-1999',
+  ctaLink = 'tel:+16623491999'
+} = Astro.props;
+---
+
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+  <!-- Background Image -->
+  <div 
+    class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+    style={`background-image: url('${backgroundImage}')`}
+  ></div>
+  
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+  
+  <!-- Content -->
+  <div class="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight hero-title opacity-0 transform translate-y-8">
+      {title}
+    </h1>
+    
+    {subtitle && (
+      <p class="text-xl sm:text-2xl mb-8 text-gray-100 max-w-3xl mx-auto hero-subtitle opacity-0 transform translate-y-8">
+        {subtitle}
+      </p>
+    )}
+    
+    {showCTA && (
+      <div class="hero-cta opacity-0 transform translate-y-8">
+        <a 
+          href={ctaLink}
+          class="inline-block bg-accent-500 hover:bg-accent-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-200 hover:shadow-xl transform hover:-translate-y-1"
+        >
+          {ctaText}
+        </a>
+      </div>
+    )}
+  </div>
+  
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>
+
+<style>
+  .hero-title,
+  .hero-subtitle,
+  .hero-cta {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+  
+  .hero-subtitle {
+    animation-delay: 0.2s;
+  }
+  
+  .hero-cta {
+    animation-delay: 0.4s;
+  }
+  
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .hero-title,
+    .hero-subtitle,
+    .hero-cta {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>

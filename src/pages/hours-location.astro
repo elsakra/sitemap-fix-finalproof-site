@@ -1,0 +1,164 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+---
+
+<Layout 
+  title="Hours & Location - Southaven Internal Medicine"
+  description="Find our office hours and location for Southaven Internal Medicine. Located at 7680 Airways Blvd, Southaven, MS 38671. Call (662) 349-1999 to schedule."
+>
+  <Hero 
+    title="Hours & Location"
+    subtitle="Find us easily and know when we're available to serve you"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768334223/auto-site-builder/sitemap-fix-finalproof/image_9.jpg"
+    showCTA={false}
+  />
+  
+  <!-- Hours Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Regular Hours -->
+        <div class="bg-primary-50 rounded-lg p-8">
+          <h2 class="text-3xl font-bold text-primary-900 mb-6">Regular Clinic Hours</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-primary-200">
+              <span class="font-semibold text-primary-900">Monday & Wednesday</span>
+              <span class="text-gray-700">7:00 AM - 5:00 PM</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-primary-200">
+              <span class="font-semibold text-primary-900">Tuesday & Thursday</span>
+              <span class="text-gray-700">8:00 AM - 5:00 PM</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-primary-200">
+              <span class="font-semibold text-primary-900">Friday</span>
+              <span class="text-gray-700">7:00 AM - 11:00 AM</span>
+            </div>
+          </div>
+          
+          <div class="mt-6 p-4 bg-accent-500 text-white rounded-lg">
+            <p class="font-semibold text-center">
+              Please Note: We have 15 appointments open access for same day
+            </p>
+          </div>
+        </div>
+        
+        <!-- Holiday Hours -->
+        <div class="bg-white border-2 border-primary-200 rounded-lg p-8">
+          <h2 class="text-3xl font-bold text-primary-900 mb-6">Holiday Hours</h2>
+          <div class="mb-6">
+            <h3 class="text-xl font-semibold text-primary-900 mb-4">Closed on:</h3>
+            <ul class="space-y-2 text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                Memorial Day
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                July 4th
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                Labor Day
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                Thanksgiving Day
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                Christmas Day
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                New Year's Day
+              </li>
+            </ul>
+          </div>
+          
+          <div class="p-4 bg-green-50 border border-green-200 rounded-lg">
+            <p class="text-green-800 font-medium text-center">
+              We are open all other holidays
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Location Section -->
+  <section class="py-16 bg-primary-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-4">Location/Directions</h2>
+        <p class="text-lg text-gray-700">
+          Our office is located at 7680 Airways Blvd. Southaven, MS 38671
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Map -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+          <img 
+            src="https://res.cloudinary.com/dil14r8je/image/upload/v1768334223/auto-site-builder/sitemap-fix-finalproof/image_8.jpg" 
+            alt="Map to Southaven Internal Medicine" 
+            class="w-full rounded-lg mb-4"
+          />
+          <div class="text-center">
+            <a 
+              href="https://maps.google.com/?q=7680+Airways+Blvd+Southaven+MS+38671" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="inline-block bg-accent-500 hover:bg-accent-600 text-white px-6 py-3 rounded-full font-semibold transition-colors"
+            >
+              Get Directions
+            </a>
+          </div>
+        </div>
+        
+        <!-- Directions -->
+        <div class="space-y-6">
+          <div class="bg-white rounded-lg shadow-md p-6">
+            <h3 class="text-xl font-semibold text-primary-900 mb-4">Address</h3>
+            <div class="flex items-start space-x-3">
+              <img 
+                src="https://res.cloudinary.com/dil14r8je/image/upload/v1768334222/auto-site-builder/sitemap-fix-finalproof/image_4.png" 
+                alt="Location" 
+                class="h-6 w-6 mt-1"
+              />
+              <address class="text-gray-700 not-italic">
+                7680 Airways Blvd.<br>
+                Southaven, MS 38671
+              </address>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-lg shadow-md p-6">
+            <h3 class="text-xl font-semibold text-primary-900 mb-4">Important Notes</h3>
+            <div class="space-y-3 text-gray-700">
+              <p class="flex items-start">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3 mt-2"></span>
+                Turn in here (see map for exact location)
+              </p>
+              <p class="flex items-start">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3 mt-2"></span>
+                Our office is below the children's clinic
+              </p>
+            </div>
+          </div>
+          
+          <div class="bg-accent-500 text-white rounded-lg p-6 text-center">
+            <h3 class="text-xl font-semibold mb-3">Need Help Finding Us?</h3>
+            <p class="mb-4">Call us and we'll help guide you to our office</p>
+            <a 
+              href="tel:+16623491999" 
+              class="inline-block bg-white text-accent-500 hover:bg-gray-100 px-6 py-3 rounded-full font-semibold transition-colors"
+            >
+              Call (662) 349-1999
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

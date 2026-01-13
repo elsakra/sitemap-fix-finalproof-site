@@ -1,0 +1,140 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+---
+
+<Layout 
+  title="Meet our Providers - Southaven Internal Medicine"
+  description="Meet Dr. Magdi Wassef and Dr. Mary Missak, board-certified internal medicine physicians at Southaven Internal Medicine with over 30 years of experience each."
+>
+  <Hero 
+    title="Meet our Providers"
+    subtitle="Board-certified physicians with over 30 years of experience each"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768334225/auto-site-builder/sitemap-fix-finalproof/image_10.jpg"
+    showCTA={false}
+  />
+  
+  <!-- Providers Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-16">
+        <!-- Dr. Magdi Wassef -->
+        <div class="provider-card bg-primary-50 rounded-lg p-8 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+            <div class="lg:col-span-1 text-center">
+              <img 
+                src="https://res.cloudinary.com/dil14r8je/image/upload/v1768334225/auto-site-builder/sitemap-fix-finalproof/image_11.jpg" 
+                alt="Dr. Magdi Wassef" 
+                class="w-48 h-48 rounded-full object-cover mx-auto shadow-lg"
+              />
+              <h2 class="text-2xl font-bold text-primary-900 mt-6">Dr. Magdi Wassef</h2>
+              <p class="text-accent-600 font-semibold">Founder & Internal Medicine Physician</p>
+            </div>
+            
+            <div class="lg:col-span-2">
+              <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p>
+                  Dr. Magdi Wassef has been practicing internal medicine for over thirty years.
+                </p>
+                <p>
+                  He graduated from Alexandria Medical School in Egypt in 1985.
+                </p>
+                <p>
+                  He then traveled to Wales, United Kingdom, for his internal medicine residency in 1989.
+                </p>
+                <p>
+                  From there, his journey brought him to the United States where he completed his residency at Methodist University Hospital.
+                </p>
+                <p>
+                  After completing his residency, Dr. Wassef practiced in Tallahatchie General Hospital in Charleston, MS from 1994 to 1996 and then moved back to Memphis where he started Southaven Internal Medicine in 1996.
+                </p>
+                <p>
+                  Dr. Wassef is a member of the American College of Physicians, the American Medical Association, and is board certified in internal medicine.
+                </p>
+                <p>
+                  He is married to Amira and they have two college aged children, Megan and David.
+                </p>
+                <p>
+                  When he is not working, Dr. Wassef enjoys spending time with his family and friends and serving in his church.
+                </p>
+              </div>
+              
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">Board Certified</span>
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">30+ Years Experience</span>
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">Practice Founder</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dr. Mary Missak -->
+        <div class="provider-card bg-white border-2 border-primary-200 rounded-lg p-8 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+            <div class="lg:col-span-1 text-center">
+              <img 
+                src="https://res.cloudinary.com/dil14r8je/image/upload/v1768334225/auto-site-builder/sitemap-fix-finalproof/image_12.jpg" 
+                alt="Dr. Mary Missak" 
+                class="w-48 h-48 rounded-full object-cover mx-auto shadow-lg"
+              />
+              <h2 class="text-2xl font-bold text-primary-900 mt-6">Dr. Mary Missak</h2>
+              <p class="text-accent-600 font-semibold">Internal Medicine Physician</p>
+            </div>
+            
+            <div class="lg:col-span-2">
+              <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p>
+                  Dr. Mary Missak has been practicing internal medicine for over 30 years.
+                </p>
+                <p>
+                  She graduated from University Of Alexandria Medical School in 1978.
+                </p>
+                <p>
+                  After spending time in England, Dr. Missak moved to Memphis for her internal medicine residency at Methodist University Hospital.
+                </p>
+                <p>
+                  In 2000, she joined her brother (Dr. Wassef) at Southaven Internal Medicine.
+                </p>
+                <p>
+                  In 2019, Dr. Missak received her MBA from Christian Brothers University.
+                </p>
+                <p>
+                  Dr. Missak is the Chief of Medicine at Baptist Desoto Hospital in addition to serving as the medical director for Campus Hospice Southaven division.
+                </p>
+                <p>
+                  She has two children who are both in the medical field.
+                </p>
+                <p>
+                  When she is not working, Dr. Missak loves to paint and spend time with friends and family.
+                </p>
+              </div>
+              
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">Board Certified</span>
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">30+ Years Experience</span>
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">MBA</span>
+                <span class="bg-accent-500 text-white px-3 py-1 rounded-full text-sm font-medium">Chief of Medicine</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Call to Action -->
+  <section class="py-16 bg-primary-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold mb-4">Ready to Schedule an Appointment?</h2>
+      <p class="text-xl text-primary-100 mb-8">
+        Our experienced physicians are here to provide you with the highest level of care in a friendly and comfortable environment.
+      </p>
+      <a 
+        href="tel:+16623491999" 
+        class="inline-block bg-accent-500 hover:bg-accent-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-200 hover:shadow-lg transform hover:-translate-y-1"
+      >
+        Call us today at (662) 349-1999
+      </a>
+    </div>
+  </section>
+</Layout>

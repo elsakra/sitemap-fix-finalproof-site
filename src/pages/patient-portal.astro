@@ -1,0 +1,99 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+---
+
+<Layout 
+  title="Patient Portal - Southaven Internal Medicine"
+  description="Access your patient portal for Southaven Internal Medicine. View test results, request refills, and manage your health records online through our secure portal."
+>
+  <Hero 
+    title="Welcome to the Patient Portal"
+    subtitle="Connect with your physician in a convenient and secure environment"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768334223/auto-site-builder/sitemap-fix-finalproof/image_6.jpg"
+    ctaText="Click Here to Access the Portal"
+    ctaLink="#portal-access"
+  />
+  
+  <!-- Portal Access Section -->
+  <section id="portal-access" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <div class="bg-primary-50 rounded-lg p-8 mb-8">
+          <img 
+            src="https://res.cloudinary.com/dil14r8je/image/upload/v1768334223/auto-site-builder/sitemap-fix-finalproof/image_7.jpg" 
+            alt="Patient Portal Access" 
+            class="mx-auto mb-6 rounded-lg shadow-md max-w-sm w-full"
+          />
+          <a 
+            href="#" 
+            class="inline-block bg-accent-500 hover:bg-accent-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-200 hover:shadow-lg transform hover:-translate-y-1"
+          >
+            Click Here to Access the Portal
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Portal Information -->
+  <section class="py-16 bg-primary-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-12">
+        <!-- What is the patient portal? -->
+        <div class="bg-white rounded-lg shadow-md p-8">
+          <h2 class="text-2xl font-bold text-primary-900 mb-4">What is the patient portal?</h2>
+          <p class="text-gray-700 text-lg leading-relaxed">
+            This forum allows you to connect with your physician in a convenient and secure environment. Upon enrolling in the portal, patients can access test results, request refills, and view health records online.
+          </p>
+        </div>
+        
+        <!-- How to register -->
+        <div class="bg-white rounded-lg shadow-md p-8">
+          <h2 class="text-2xl font-bold text-primary-900 mb-4">How do I register for the portal?</h2>
+          <p class="text-gray-700 text-lg leading-relaxed mb-4">
+            To register for the portal, either give us a call and ask for us to send you an invite to your email, or you will be sent one automatically at your next office visit.
+          </p>
+          <p class="text-gray-700 text-lg leading-relaxed">
+            Your invite will come to your email and have instructions to set up your account.
+          </p>
+          <div class="mt-6">
+            <a 
+              href="tel:+16623491999" 
+              class="inline-block bg-accent-500 hover:bg-accent-600 text-white px-6 py-3 rounded-full font-semibold transition-colors"
+            >
+              Call (662) 349-1999 to Register
+            </a>
+          </div>
+        </div>
+        
+        <!-- What is Healow? -->
+        <div class="bg-white rounded-lg shadow-md p-8">
+          <h2 class="text-2xl font-bold text-primary-900 mb-4">What is Healow?</h2>
+          <div class="space-y-4 text-gray-700 text-lg leading-relaxed">
+            <p>
+              Healow is our mobile app that offers you all kinds of features through your portal account. Download the app and use our unique practice code to register your account.
+            </p>
+            <p>
+              View your records, request refills, check in for appointments, and contact us all through the app. Your Healow login info is the same as your portal login info.
+            </p>
+          </div>
+        </div>
+        
+        <!-- Questions -->
+        <div class="bg-accent-500 text-white rounded-lg p-8 text-center">
+          <h2 class="text-2xl font-bold mb-4">Questions?</h2>
+          <p class="text-lg mb-6">
+            Give us a call at (662) 349-1999 or ask the medical assistant on your next visit!
+          </p>
+          <a 
+            href="tel:+16623491999" 
+            class="inline-block bg-white text-accent-500 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-colors"
+          >
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

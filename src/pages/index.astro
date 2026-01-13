@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import About from '../components/About.astro';
+import Contact from '../components/Contact.astro';
+---
+
+<Layout 
+  title="Southaven Internal Medicine - Dedicated to our patients since 1996"
+  description="Southaven Internal Medicine has been committed to providing patients with the highest level of care in a friendly and comfortable environment since 1996. Board certified physicians in Southaven, MS."
+>
+  <Hero 
+    title="Southaven Internal Medicine"
+    subtitle="Dedicated to our patients since 1996 - Providing the highest level of care in a friendly and comfortable environment"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768334222/auto-site-builder/sitemap-fix-finalproof/image_1.jpg"
+  />
+  
+  <About />
+  
+  <Services />
+  
+  <Contact />
+</Layout>
